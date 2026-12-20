@@ -1,6 +1,12 @@
 # Retail Analytics & AI-Powered Sales Forecasting System
 
+[![Live App](https://img.shields.io/badge/Live%20Demo-Streamlit%20App-0D9488?style=for-the-badge&logo=streamlit&logoColor=white)](https://retail-analytics-ai-sales-forecasting-sumukh.streamlit.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-0F2942?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sumukh2710-tech/Retail-Analytics-AI-Sales-Forecasting)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+
 An end-to-end **Retail Sales Analytics, Machine Learning & AI-Powered Forecasting System** built with Python, Scikit-learn, Statsmodels, XGBoost, Plotly, and Streamlit. It transforms **73,000 retail sales records** across **8 Indian stores, 4 regions, 5 categories, and 20 brands (Jan 2023 – Dec 2024)** into an interactive, enterprise-grade decision-support platform.
+
+**Live Dashboard:** https://retail-analytics-ai-sales-forecasting-sumukh.streamlit.app/
 
 ---
 
@@ -223,7 +229,7 @@ Retail-Analytics-AI-Sales-Forecasting/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<YOUR_USERNAME>/Retail-Analytics-AI-Sales-Forecasting.git
+git clone https://github.com/sumukh2710-tech/Retail-Analytics-AI-Sales-Forecasting.git
 cd Retail-Analytics-AI-Sales-Forecasting
 
 # 2. Install dependencies

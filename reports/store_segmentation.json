@@ -1,0 +1,240 @@
+{
+  "n_stores": 8,
+  "features_used": [
+    "Total_Revenue",
+    "Total_Units_Sold",
+    "Avg_Revenue",
+    "Avg_Store_Rating",
+    "Sales_Frequency",
+    "Avg_Discount",
+    "Promo_Rate_Pct"
+  ],
+  "k_values": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "inertias": [
+    33.9175,
+    17.164,
+    12.1123,
+    7.1372,
+    3.3143
+  ],
+  "silhouettes": [
+    0.2654,
+    0.3819,
+    0.273,
+    0.1965,
+    0.19
+  ],
+  "best_silhouette_k": 3,
+  "chosen_k": 3,
+  "chosen_silhouette": 0.3819,
+  "cluster_profiles": [
+    {
+      "Cluster": 1,
+      "Segment": "High-Performing",
+      "Store_Count": 4,
+      "Stores": [
+        "Delhi",
+        "Bangalore",
+        "Mumbai",
+        "Chennai"
+      ],
+      "Total_Revenue": 20744953614.38,
+      "Avg_Store_Revenue": 5186238403.59,
+      "Avg_Units_Sold": 228277.2,
+      "Avg_Revenue_Per_Record": 567254.88,
+      "Avg_Store_Rating": 4.251,
+      "Avg_Sales_Frequency": 9143.0,
+      "Avg_Discount": 10.04,
+      "Promo_Rate_Pct": 29.69,
+      "Returning_Pct": 59.87,
+      "Recommendations": [
+        "Prioritize safety-stock replenishment on top-selling categories to prevent stockouts.",
+        "Document store-level merchandising & staffing playbooks to replicate across peer locations.",
+        "Test disciplined discount reduction (current avg 10.04%) to protect gross margin."
+      ]
+    },
+    {
+      "Cluster": 2,
+      "Segment": "Average-Performing",
+      "Store_Count": 2,
+      "Stores": [
+        "Pune",
+        "Kolkata"
+      ],
+      "Total_Revenue": 10269730983.65,
+      "Avg_Store_Revenue": 5134865491.82,
+      "Avg_Units_Sold": 228559.0,
+      "Avg_Revenue_Per_Record": 558445.18,
+      "Avg_Store_Rating": 4.247,
+      "Avg_Sales_Frequency": 9195.0,
+      "Avg_Discount": 10.01,
+      "Promo_Rate_Pct": 30.34,
+      "Returning_Pct": 60.46,
+      "Recommendations": [
+        "Run targeted bundle promotions to lift Average Revenue per record and basket depth.",
+        "Benchmark category mix against High-Performing stores to capture untapped cross-sell demand.",
+        "Strengthen customer retention campaigns (returning mix: 60.5%)."
+      ]
+    },
+    {
+      "Cluster": 0,
+      "Segment": "Low-Performing",
+      "Store_Count": 2,
+      "Stores": [
+        "Ahmedabad",
+        "Hyderabad"
+      ],
+      "Total_Revenue": 10119098267.02,
+      "Avg_Store_Revenue": 5059549133.51,
+      "Avg_Units_Sold": 223539.0,
+      "Avg_Revenue_Per_Record": 560986.84,
+      "Avg_Store_Rating": 4.25,
+      "Avg_Sales_Frequency": 9019.0,
+      "Avg_Discount": 9.94,
+      "Promo_Rate_Pct": 29.99,
+      "Returning_Pct": 59.71,
+      "Recommendations": [
+        "Conduct focused store audit on footfall conversion, SKU availability, and local competition.",
+        "Reallocate slow-moving inventory and concentrate assortment on high-velocity staples.",
+        "Evaluate promotional ROI carefully (avg rating: 4.25, promo rate: 30.0%)."
+      ]
+    }
+  ],
+  "store_table": [
+    {
+      "Store_ID": "STR_103",
+      "Store_Location": "Delhi",
+      "Region": "North",
+      "Total_Revenue": 5223064263.8365,
+      "Total_Units_Sold": 229475,
+      "Avg_Revenue": 569395.428304426,
+      "Avg_Store_Rating": 4.250714302062988,
+      "Sales_Frequency": 9173,
+      "Avg_Discount": 9.968930557069662,
+      "Promo_Rate_Pct": 29.510520004360625,
+      "Avg_Stock": 275.5898833533195,
+      "Returning_Pct": 59.3371852174861,
+      "Cluster": 1,
+      "Segment": "High-Performing"
+    },
+    {
+      "Store_ID": "STR_102",
+      "Store_Location": "Bangalore",
+      "Region": "South",
+      "Total_Revenue": 5186276605.8725,
+      "Total_Units_Sold": 228384,
+      "Avg_Revenue": 565323.3710347178,
+      "Avg_Store_Rating": 4.250980854034424,
+      "Sales_Frequency": 9174,
+      "Avg_Discount": 9.99836494440811,
+      "Promo_Rate_Pct": 30.085022890778284,
+      "Avg_Stock": 277.1071506431219,
+      "Returning_Pct": 59.12361020274689,
+      "Cluster": 1,
+      "Segment": "High-Performing"
+    },
+    {
+      "Store_ID": "STR_101",
+      "Store_Location": "Mumbai",
+      "Region": "West",
+      "Total_Revenue": 5169675266.9145,
+      "Total_Units_Sold": 226670,
+      "Avg_Revenue": 571929.999658646,
+      "Avg_Store_Rating": 4.250182151794434,
+      "Sales_Frequency": 9039,
+      "Avg_Discount": 10.091824316849209,
+      "Promo_Rate_Pct": 29.59398163513663,
+      "Avg_Stock": 274.8364863369842,
+      "Returning_Pct": 60.18364863369842,
+      "Cluster": 1,
+      "Segment": "High-Performing"
+    },
+    {
+      "Store_ID": "STR_104",
+      "Store_Location": "Chennai",
+      "Region": "South",
+      "Total_Revenue": 5165937477.752,
+      "Total_Units_Sold": 228580,
+      "Avg_Revenue": 562370.724771609,
+      "Avg_Store_Rating": 4.2505011558532715,
+      "Sales_Frequency": 9186,
+      "Avg_Discount": 10.113760069671239,
+      "Promo_Rate_Pct": 29.588504245591118,
+      "Avg_Stock": 273.5731548007838,
+      "Returning_Pct": 60.82081428260396,
+      "Cluster": 1,
+      "Segment": "High-Performing"
+    },
+    {
+      "Store_ID": "STR_105",
+      "Store_Location": "Pune",
+      "Region": "West",
+      "Total_Revenue": 5161898681.9205,
+      "Total_Units_Sold": 227715,
+      "Avg_Revenue": 557801.8891204344,
+      "Avg_Store_Rating": 4.245418548583984,
+      "Sales_Frequency": 9254,
+      "Avg_Discount": 10.076723578992867,
+      "Promo_Rate_Pct": 30.451696563648152,
+      "Avg_Stock": 273.82580505727253,
+      "Returning_Pct": 60.30905554354874,
+      "Cluster": 2,
+      "Segment": "Average-Performing"
+    },
+    {
+      "Store_ID": "STR_107",
+      "Store_Location": "Kolkata",
+      "Region": "East",
+      "Total_Revenue": 5107832301.7265,
+      "Total_Units_Sold": 229403,
+      "Avg_Revenue": 559088.4743571037,
+      "Avg_Store_Rating": 4.248172283172607,
+      "Sales_Frequency": 9136,
+      "Avg_Discount": 9.95183887915937,
+      "Promo_Rate_Pct": 30.232049036777582,
+      "Avg_Stock": 275.8400831873905,
+      "Returning_Pct": 60.60639229422067,
+      "Cluster": 2,
+      "Segment": "Average-Performing"
+    },
+    {
+      "Store_ID": "STR_108",
+      "Store_Location": "Ahmedabad",
+      "Region": "West",
+      "Total_Revenue": 5078321969.5415,
+      "Total_Units_Sold": 223994,
+      "Avg_Revenue": 562757.3104545102,
+      "Avg_Store_Rating": 4.249978065490723,
+      "Sales_Frequency": 9024,
+      "Avg_Discount": 9.935172872340425,
+      "Promo_Rate_Pct": 29.864804964539005,
+      "Avg_Stock": 272.990469858156,
+      "Returning_Pct": 59.363918439716315,
+      "Cluster": 0,
+      "Segment": "Low-Performing"
+    },
+    {
+      "Store_ID": "STR_106",
+      "Store_Location": "Hyderabad",
+      "Region": "South",
+      "Total_Revenue": 5040776297.478,
+      "Total_Units_Sold": 223084,
+      "Avg_Revenue": 559216.3631548702,
+      "Avg_Store_Rating": 4.249467372894287,
+      "Sales_Frequency": 9014,
+      "Avg_Discount": 9.944530729975593,
+      "Promo_Rate_Pct": 30.108719769247838,
+      "Avg_Stock": 273.19968937208785,
+      "Returning_Pct": 60.05103172842246,
+      "Cluster": 0,
+      "Segment": "Low-Performing"
+    }
+  ],
+  "note": "With 8 retail stores, K-Means identifies nuanced micro-tier differences (silhouette=0.3819 at k=3; highest silhouette=0.3819 at k=3). Because stores show relatively balanced sales footprints, cluster labels reflect actual revenue ranking."
+}

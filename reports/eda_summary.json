@@ -1,0 +1,1371 @@
+{
+  "overall": {
+    "records": 73000,
+    "total_revenue": 41133782865.04,
+    "total_sales": 45708091467.57,
+    "total_discount_amount": 4574308602.2,
+    "effective_discount_rate_pct": 10.01,
+    "total_units_sold": 1817305,
+    "avg_revenue_per_record": 563476.48,
+    "median_revenue_per_record": 422356.45,
+    "avg_unit_price": 25110.21,
+    "avg_units_per_record": 24.89,
+    "avg_discount_pct": 10.01,
+    "avg_store_rating": 4.249,
+    "num_stores": 8,
+    "num_regions": 4,
+    "num_products": 998,
+    "num_categories": 5,
+    "num_subcategories": 15,
+    "num_brands": 20,
+    "low_stock_records": 8039,
+    "low_stock_pct": 11.01,
+    "date_start": "2023-01-01",
+    "date_end": "2024-12-31"
+  },
+  "products": {
+    "by_category": [
+      {
+        "Product_Category": "Electronics",
+        "Revenue": 8318538868.8795,
+        "Total_Sales": 9239969401.04,
+        "Units_Sold": 367921,
+        "Records": 14640,
+        "Avg_Revenue": 568206.2068906763,
+        "Avg_Discount": 9.951161202185792,
+        "Avg_Stock": 275.00744535519124,
+        "Revenue_Share_Pct": 20.22
+      },
+      {
+        "Product_Category": "Home Appliances",
+        "Revenue": 8262751184.0245,
+        "Total_Sales": 9179564431.74,
+        "Units_Sold": 365113,
+        "Records": 14651,
+        "Avg_Revenue": 563971.8233584397,
+        "Avg_Discount": 10.001365094532796,
+        "Avg_Stock": 275.0416353832503,
+        "Revenue_Share_Pct": 20.09
+      },
+      {
+        "Product_Category": "Fashion",
+        "Revenue": 8215645302.684,
+        "Total_Sales": 9126090849.98,
+        "Units_Sold": 361431,
+        "Records": 14533,
+        "Avg_Revenue": 565309.6609567192,
+        "Avg_Discount": 9.991742929883713,
+        "Avg_Stock": 274.72545241863344,
+        "Revenue_Share_Pct": 19.97
+      },
+      {
+        "Product_Category": "Groceries",
+        "Revenue": 8170528429.9245,
+        "Total_Sales": 9095668953.37,
+        "Units_Sold": 359711,
+        "Records": 14465,
+        "Avg_Revenue": 564848.1458641203,
+        "Avg_Discount": 10.110266159695817,
+        "Avg_Stock": 273.45489111648806,
+        "Revenue_Share_Pct": 19.86
+      },
+      {
+        "Product_Category": "Sports",
+        "Revenue": 8166319079.5295,
+        "Total_Sales": 9066797831.44,
+        "Units_Sold": 363129,
+        "Records": 14711,
+        "Avg_Revenue": 555116.5168601386,
+        "Avg_Discount": 9.998640473115357,
+        "Avg_Stock": 274.87934198898785,
+        "Revenue_Share_Pct": 19.85
+      }
+    ],
+    "by_subcategory": [
+      {
+        "Product_Category": "Electronics",
+        "Product_Subcategory": "Laptops",
+        "Revenue": 2809847106.6495,
+        "Units_Sold": 123687,
+        "Records": 4989,
+        "Avg_Revenue": 563208.4799858689
+      },
+      {
+        "Product_Category": "Fashion",
+        "Product_Subcategory": "Footwear",
+        "Revenue": 2789602784.7705,
+        "Units_Sold": 121484,
+        "Records": 4853,
+        "Avg_Revenue": 574820.2729797033
+      },
+      {
+        "Product_Category": "Home Appliances",
+        "Product_Subcategory": "Cleaning",
+        "Revenue": 2783949951.798,
+        "Units_Sold": 123441,
+        "Records": 4907,
+        "Avg_Revenue": 567342.5620130425
+      },
+      {
+        "Product_Category": "Sports",
+        "Product_Subcategory": "Outdoor",
+        "Revenue": 2774214569.43,
+        "Units_Sold": 122794,
+        "Records": 4933,
+        "Avg_Revenue": 562378.7896675451
+      },
+      {
+        "Product_Category": "Electronics",
+        "Product_Subcategory": "Accessories",
+        "Revenue": 2765189175.0615,
+        "Units_Sold": 121778,
+        "Records": 4841,
+        "Avg_Revenue": 571202.060537389
+      },
+      {
+        "Product_Category": "Groceries",
+        "Product_Subcategory": "Snacks",
+        "Revenue": 2760215790.9625,
+        "Units_Sold": 120324,
+        "Records": 4842,
+        "Avg_Revenue": 570056.9580674309
+      },
+      {
+        "Product_Category": "Home Appliances",
+        "Product_Subcategory": "Lighting",
+        "Revenue": 2757629775.688,
+        "Units_Sold": 120994,
+        "Records": 4872,
+        "Avg_Revenue": 566015.9638111659
+      },
+      {
+        "Product_Category": "Electronics",
+        "Product_Subcategory": "Mobiles",
+        "Revenue": 2743502587.1685,
+        "Units_Sold": 122456,
+        "Records": 4810,
+        "Avg_Revenue": 570374.7582470893
+      },
+      {
+        "Product_Category": "Sports",
+        "Product_Subcategory": "Gym Equipment",
+        "Revenue": 2735995221.623,
+        "Units_Sold": 122526,
+        "Records": 4966,
+        "Avg_Revenue": 550945.473544704
+      },
+      {
+        "Product_Category": "Home Appliances",
+        "Product_Subcategory": "Kitchen",
+        "Revenue": 2721171456.5385,
+        "Units_Sold": 120678,
+        "Records": 4872,
+        "Avg_Revenue": 558532.7291745689
+      },
+      {
+        "Product_Category": "Fashion",
+        "Product_Subcategory": "Women Clothing",
+        "Revenue": 2715654831.412,
+        "Units_Sold": 120948,
+        "Records": 4864,
+        "Avg_Revenue": 558317.1939580593
+      },
+      {
+        "Product_Category": "Groceries",
+        "Product_Subcategory": "Beverages",
+        "Revenue": 2710765788.174,
+        "Units_Sold": 119905,
+        "Records": 4861,
+        "Avg_Revenue": 557655.9942756634
+      },
+      {
+        "Product_Category": "Fashion",
+        "Product_Subcategory": "Men Clothing",
+        "Revenue": 2710387686.5015,
+        "Units_Sold": 118999,
+        "Records": 4816,
+        "Avg_Revenue": 562788.140884863
+      },
+      {
+        "Product_Category": "Groceries",
+        "Product_Subcategory": "Household",
+        "Revenue": 2699546850.788,
+        "Units_Sold": 119482,
+        "Records": 4762,
+        "Avg_Revenue": 566893.5007954641
+      },
+      {
+        "Product_Category": "Sports",
+        "Product_Subcategory": "Athletics",
+        "Revenue": 2656109288.4765,
+        "Units_Sold": 117809,
+        "Records": 4812,
+        "Avg_Revenue": 551976.1613625311
+      }
+    ],
+    "by_brand": [
+      {
+        "Brand": "Levis",
+        "Revenue": 2136318689.501,
+        "Units_Sold": 92455,
+        "Records": 3691,
+        "Avg_Unit_Price": 25378.673432674073,
+        "Avg_Discount": 10.131400704416148
+      },
+      {
+        "Brand": "Amul",
+        "Revenue": 2108331686.0605,
+        "Units_Sold": 92722,
+        "Records": 3692,
+        "Avg_Unit_Price": 25216.269217226436,
+        "Avg_Discount": 10.29252437703142
+      },
+      {
+        "Brand": "OnePlus",
+        "Revenue": 2091627146.66,
+        "Units_Sold": 93375,
+        "Records": 3714,
+        "Avg_Unit_Price": 24900.12658858374,
+        "Avg_Discount": 10.008077544426495
+      },
+      {
+        "Brand": "Samsung",
+        "Revenue": 2086056841.3195,
+        "Units_Sold": 91824,
+        "Records": 3691,
+        "Avg_Unit_Price": 25141.478591167706,
+        "Avg_Discount": 9.852343538336495
+      },
+      {
+        "Brand": "LG",
+        "Revenue": 2084596712.9335,
+        "Units_Sold": 91210,
+        "Records": 3636,
+        "Avg_Unit_Price": 25304.947945544554,
+        "Avg_Discount": 10.052255225522552
+      },
+      {
+        "Brand": "Sony",
+        "Revenue": 2081671657.033,
+        "Units_Sold": 91558,
+        "Records": 3587,
+        "Avg_Unit_Price": 25219.37670197937,
+        "Avg_Discount": 10.069696124895456
+      },
+      {
+        "Brand": "Philips",
+        "Revenue": 2080068566.7135,
+        "Units_Sold": 92230,
+        "Records": 3699,
+        "Avg_Unit_Price": 25163.916731549067,
+        "Avg_Discount": 10.087861584211948
+      },
+      {
+        "Brand": "Prestige",
+        "Revenue": 2062600707.826,
+        "Units_Sold": 90663,
+        "Records": 3683,
+        "Avg_Unit_Price": 25185.01026337225,
+        "Avg_Discount": 9.979636166168884
+      },
+      {
+        "Brand": "Apple",
+        "Revenue": 2059183223.867,
+        "Units_Sold": 91164,
+        "Records": 3648,
+        "Avg_Unit_Price": 24971.224427083333,
+        "Avg_Discount": 9.876644736842104
+      },
+      {
+        "Brand": "Adidas",
+        "Revenue": 2058839125.7775,
+        "Units_Sold": 91634,
+        "Records": 3713,
+        "Avg_Unit_Price": 24870.720584433075,
+        "Avg_Discount": 9.748182063021815
+      },
+      {
+        "Brand": "Decathlon",
+        "Revenue": 2054821379.396,
+        "Units_Sold": 89851,
+        "Records": 3644,
+        "Avg_Unit_Price": 25135.867384742043,
+        "Avg_Discount": 10.00548847420417
+      },
+      {
+        "Brand": "H&M",
+        "Revenue": 2050385003.421,
+        "Units_Sold": 89200,
+        "Records": 3665,
+        "Avg_Unit_Price": 25300.025858117326,
+        "Avg_Discount": 9.89631650750341
+      },
+      {
+        "Brand": "Yonex",
+        "Revenue": 2044322911.6805,
+        "Units_Sold": 91876,
+        "Records": 3705,
+        "Avg_Unit_Price": 24908.52445074224,
+        "Avg_Discount": 10.15114709851552
+      },
+      {
+        "Brand": "Tata",
+        "Revenue": 2037141902.986,
+        "Units_Sold": 89207,
+        "Records": 3598,
+        "Avg_Unit_Price": 25373.760700389106,
+        "Avg_Discount": 10.065314063368538
+      },
+      {
+        "Brand": "Whirlpool",
+        "Revenue": 2035485196.5515,
+        "Units_Sold": 91010,
+        "Records": 3633,
+        "Avg_Unit_Price": 24981.31509496284,
+        "Avg_Discount": 9.884393063583815
+      },
+      {
+        "Brand": "Nike",
+        "Revenue": 2035414233.68,
+        "Units_Sold": 91408,
+        "Records": 3597,
+        "Avg_Unit_Price": 24912.948968584933,
+        "Avg_Discount": 9.880455935501807
+      },
+      {
+        "Brand": "Britannia",
+        "Revenue": 2026740231.5225,
+        "Units_Sold": 89745,
+        "Records": 3562,
+        "Avg_Unit_Price": 24919.610022459296,
+        "Avg_Discount": 10.067377877596856
+      },
+      {
+        "Brand": "Reebok",
+        "Revenue": 2008335662.6755,
+        "Units_Sold": 89768,
+        "Records": 3649,
+        "Avg_Unit_Price": 25086.57794464237,
+        "Avg_Discount": 10.091805974239518
+      },
+      {
+        "Brand": "Nestle",
+        "Revenue": 1998314609.3555,
+        "Units_Sold": 88037,
+        "Records": 3613,
+        "Avg_Unit_Price": 25027.505756988652,
+        "Avg_Discount": 10.011071132023249
+      },
+      {
+        "Brand": "Puma",
+        "Revenue": 1993527376.082,
+        "Units_Sold": 88368,
+        "Records": 3580,
+        "Avg_Unit_Price": 25209.738081005587,
+        "Avg_Discount": 10.057262569832401
+      }
+    ],
+    "top_10_products": [
+      {
+        "Product_ID": "PRD_713",
+        "Revenue": 67829760.4345,
+        "Units_Sold": 2793,
+        "Records": 106,
+        "Avg_Price": 27118.01820754717,
+        "Avg_Stock": 272.74528301886795
+      },
+      {
+        "Product_ID": "PRD_379",
+        "Revenue": 67512418.962,
+        "Units_Sold": 2907,
+        "Records": 99,
+        "Avg_Price": 25300.00323232323,
+        "Avg_Stock": 293.07070707070704
+      },
+      {
+        "Product_ID": "PRD_632",
+        "Revenue": 62616932.399,
+        "Units_Sold": 2241,
+        "Records": 85,
+        "Avg_Price": 29343.075294117647,
+        "Avg_Stock": 286.4117647058824
+      },
+      {
+        "Product_ID": "PRD_279",
+        "Revenue": 59870015.0735,
+        "Units_Sold": 2448,
+        "Records": 89,
+        "Avg_Price": 26383.65797752809,
+        "Avg_Stock": 291.34831460674155
+      },
+      {
+        "Product_ID": "PRD_727",
+        "Revenue": 58192889.078999996,
+        "Units_Sold": 2511,
+        "Records": 98,
+        "Avg_Price": 25176.747551020406,
+        "Avg_Stock": 269.2857142857143
+      },
+      {
+        "Product_ID": "PRD_602",
+        "Revenue": 57787855.4515,
+        "Units_Sold": 2513,
+        "Records": 94,
+        "Avg_Price": 24841.24074468085,
+        "Avg_Stock": 270.51063829787233
+      },
+      {
+        "Product_ID": "PRD_197",
+        "Revenue": 57329473.53,
+        "Units_Sold": 2351,
+        "Records": 87,
+        "Avg_Price": 26517.94747126437,
+        "Avg_Stock": 299.0919540229885
+      },
+      {
+        "Product_ID": "PRD_333",
+        "Revenue": 56596982.711,
+        "Units_Sold": 2213,
+        "Records": 96,
+        "Avg_Price": 26655.974583333333,
+        "Avg_Stock": 302.3229166666667
+      },
+      {
+        "Product_ID": "PRD_041",
+        "Revenue": 56322986.3405,
+        "Units_Sold": 2470,
+        "Records": 97,
+        "Avg_Price": 25178.42505154639,
+        "Avg_Stock": 268.07216494845363
+      },
+      {
+        "Product_ID": "PRD_145",
+        "Revenue": 56158798.0855,
+        "Units_Sold": 2442,
+        "Records": 92,
+        "Avg_Price": 25906.447282608693,
+        "Avg_Stock": 279.4891304347826
+      }
+    ],
+    "bottom_10_products": [
+      {
+        "Product_ID": "PRD_083",
+        "Revenue": 19170449.2515,
+        "Units_Sold": 1051,
+        "Records": 54,
+        "Avg_Price": 21046.718703703704,
+        "Avg_Stock": 275.037037037037
+      },
+      {
+        "Product_ID": "PRD_298",
+        "Revenue": 25755091.311,
+        "Units_Sold": 1235,
+        "Records": 60,
+        "Avg_Price": 23964.363666666668,
+        "Avg_Stock": 311.06666666666666
+      },
+      {
+        "Product_ID": "PRD_235",
+        "Revenue": 26732570.944000002,
+        "Units_Sold": 1350,
+        "Records": 56,
+        "Avg_Price": 21252.310357142855,
+        "Avg_Stock": 243.89285714285714
+      },
+      {
+        "Product_ID": "PRD_711",
+        "Revenue": 26746961.617,
+        "Units_Sold": 1305,
+        "Records": 55,
+        "Avg_Price": 24240.703636363636,
+        "Avg_Stock": 253.56363636363636
+      },
+      {
+        "Product_ID": "PRD_899",
+        "Revenue": 26792918.184,
+        "Units_Sold": 1437,
+        "Records": 68,
+        "Avg_Price": 22058.058088235295,
+        "Avg_Stock": 288.5
+      },
+      {
+        "Product_ID": "PRD_769",
+        "Revenue": 26929344.38,
+        "Units_Sold": 1313,
+        "Records": 57,
+        "Avg_Price": 22146.177719298244,
+        "Avg_Stock": 245.52631578947367
+      },
+      {
+        "Product_ID": "PRD_257",
+        "Revenue": 27179350.024,
+        "Units_Sold": 1438,
+        "Records": 64,
+        "Avg_Price": 23303.279375,
+        "Avg_Stock": 257.8125
+      },
+      {
+        "Product_ID": "PRD_328",
+        "Revenue": 27202156.0565,
+        "Units_Sold": 1252,
+        "Records": 51,
+        "Avg_Price": 24440.925098039213,
+        "Avg_Stock": 256.54901960784315
+      },
+      {
+        "Product_ID": "PRD_715",
+        "Revenue": 27362723.0145,
+        "Units_Sold": 1213,
+        "Records": 47,
+        "Avg_Price": 22891.461702127657,
+        "Avg_Stock": 306.9574468085106
+      },
+      {
+        "Product_ID": "PRD_290",
+        "Revenue": 27433808.91,
+        "Units_Sold": 1423,
+        "Records": 62,
+        "Avg_Price": 21372.6814516129,
+        "Avg_Stock": 273.48387096774195
+      }
+    ]
+  },
+  "stores": {
+    "by_store": [
+      {
+        "Store_ID": "STR_103",
+        "Store_Location": "Delhi",
+        "Region": "North",
+        "Revenue": 5223064263.8365,
+        "Total_Sales": 5803046637.11,
+        "Units_Sold": 229475,
+        "Records": 9173,
+        "Avg_Revenue": 569395.428304426,
+        "Avg_Store_Rating": 4.250714302062988,
+        "Avg_Discount": 9.968930557069662,
+        "Avg_Stock": 275.5898833533195,
+        "Promo_Rate_Pct": 29.510520004360625,
+        "Revenue_Share_Pct": 12.7
+      },
+      {
+        "Store_ID": "STR_102",
+        "Store_Location": "Bangalore",
+        "Region": "South",
+        "Revenue": 5186276605.8725,
+        "Total_Sales": 5758117039.56,
+        "Units_Sold": 228384,
+        "Records": 9174,
+        "Avg_Revenue": 565323.3710347178,
+        "Avg_Store_Rating": 4.250980854034424,
+        "Avg_Discount": 9.99836494440811,
+        "Avg_Stock": 277.1071506431219,
+        "Promo_Rate_Pct": 30.085022890778284,
+        "Revenue_Share_Pct": 12.61
+      },
+      {
+        "Store_ID": "STR_101",
+        "Store_Location": "Mumbai",
+        "Region": "West",
+        "Revenue": 5169675266.9145,
+        "Total_Sales": 5751483597.78,
+        "Units_Sold": 226670,
+        "Records": 9039,
+        "Avg_Revenue": 571929.999658646,
+        "Avg_Store_Rating": 4.250182151794434,
+        "Avg_Discount": 10.091824316849209,
+        "Avg_Stock": 274.8364863369842,
+        "Promo_Rate_Pct": 29.59398163513663,
+        "Revenue_Share_Pct": 12.57
+      },
+      {
+        "Store_ID": "STR_104",
+        "Store_Location": "Chennai",
+        "Region": "South",
+        "Revenue": 5165937477.752,
+        "Total_Sales": 5749821347.88,
+        "Units_Sold": 228580,
+        "Records": 9186,
+        "Avg_Revenue": 562370.724771609,
+        "Avg_Store_Rating": 4.2505011558532715,
+        "Avg_Discount": 10.113760069671239,
+        "Avg_Stock": 273.5731548007838,
+        "Promo_Rate_Pct": 29.588504245591118,
+        "Revenue_Share_Pct": 12.56
+      },
+      {
+        "Store_ID": "STR_105",
+        "Store_Location": "Pune",
+        "Region": "West",
+        "Revenue": 5161898681.9205,
+        "Total_Sales": 5737160207.6,
+        "Units_Sold": 227715,
+        "Records": 9254,
+        "Avg_Revenue": 557801.8891204344,
+        "Avg_Store_Rating": 4.245418548583984,
+        "Avg_Discount": 10.076723578992867,
+        "Avg_Stock": 273.82580505727253,
+        "Promo_Rate_Pct": 30.451696563648152,
+        "Revenue_Share_Pct": 12.55
+      },
+      {
+        "Store_ID": "STR_107",
+        "Store_Location": "Kolkata",
+        "Region": "East",
+        "Revenue": 5107832301.7265,
+        "Total_Sales": 5672850014.33,
+        "Units_Sold": 229403,
+        "Records": 9136,
+        "Avg_Revenue": 559088.4743571037,
+        "Avg_Store_Rating": 4.248172283172607,
+        "Avg_Discount": 9.95183887915937,
+        "Avg_Stock": 275.8400831873905,
+        "Promo_Rate_Pct": 30.232049036777582,
+        "Revenue_Share_Pct": 12.42
+      },
+      {
+        "Store_ID": "STR_108",
+        "Store_Location": "Ahmedabad",
+        "Region": "West",
+        "Revenue": 5078321969.5415,
+        "Total_Sales": 5634169569.91,
+        "Units_Sold": 223994,
+        "Records": 9024,
+        "Avg_Revenue": 562757.3104545102,
+        "Avg_Store_Rating": 4.249978065490723,
+        "Avg_Discount": 9.935172872340425,
+        "Avg_Stock": 272.990469858156,
+        "Promo_Rate_Pct": 29.864804964539005,
+        "Revenue_Share_Pct": 12.35
+      },
+      {
+        "Store_ID": "STR_106",
+        "Store_Location": "Hyderabad",
+        "Region": "South",
+        "Revenue": 5040776297.478,
+        "Total_Sales": 5601443053.4,
+        "Units_Sold": 223084,
+        "Records": 9014,
+        "Avg_Revenue": 559216.3631548702,
+        "Avg_Store_Rating": 4.249467372894287,
+        "Avg_Discount": 9.944530729975593,
+        "Avg_Stock": 273.19968937208785,
+        "Promo_Rate_Pct": 30.108719769247838,
+        "Revenue_Share_Pct": 12.25
+      }
+    ],
+    "by_region": [
+      {
+        "Region": "West",
+        "Revenue": 15409895918.3765,
+        "Units_Sold": 678379,
+        "Records": 27317,
+        "Stores": 3,
+        "Avg_Revenue_Per_Store": 5136631972.792167,
+        "Avg_Store_Rating": 4.248500823974609,
+        "Avg_Discount": 10.034959915071202,
+        "Revenue_Share_Pct": 37.46
+      },
+      {
+        "Region": "South",
+        "Revenue": 15392990381.1025,
+        "Units_Sold": 680048,
+        "Records": 27374,
+        "Stores": 3,
+        "Avg_Revenue_Per_Store": 5130996793.700833,
+        "Avg_Store_Rating": 4.250321388244629,
+        "Avg_Discount": 10.019361437860743,
+        "Revenue_Share_Pct": 37.42
+      },
+      {
+        "Region": "North",
+        "Revenue": 5223064263.8365,
+        "Units_Sold": 229475,
+        "Records": 9173,
+        "Stores": 1,
+        "Avg_Revenue_Per_Store": 5223064263.8365,
+        "Avg_Store_Rating": 4.250714302062988,
+        "Avg_Discount": 9.968930557069662,
+        "Revenue_Share_Pct": 12.7
+      },
+      {
+        "Region": "East",
+        "Revenue": 5107832301.7265,
+        "Units_Sold": 229403,
+        "Records": 9136,
+        "Stores": 1,
+        "Avg_Revenue_Per_Store": 5107832301.7265,
+        "Avg_Store_Rating": 4.248172283172607,
+        "Avg_Discount": 9.95183887915937,
+        "Revenue_Share_Pct": 12.42
+      }
+    ]
+  },
+  "customer_promo": {
+    "by_customer_type": [
+      {
+        "Customer_Type": "Returning",
+        "Revenue": 24640154811.8775,
+        "Units_Sold": 1092135,
+        "Records": 43782,
+        "Avg_Revenue": 562791.8964843429,
+        "Avg_Discount": 10.023868256361062
+      },
+      {
+        "Customer_Type": "New",
+        "Revenue": 16493628053.1645,
+        "Units_Sold": 725170,
+        "Records": 29218,
+        "Avg_Revenue": 564502.2949265692,
+        "Avg_Discount": 9.990245738928058
+      }
+    ],
+    "by_payment_mode": [
+      {
+        "Payment_Mode": "Credit Card",
+        "Revenue": 10407490192.68,
+        "Units_Sold": 457270,
+        "Records": 18354,
+        "Avg_Revenue": 567042.072173913
+      },
+      {
+        "Payment_Mode": "Cash",
+        "Revenue": 10270463922.51,
+        "Units_Sold": 451834,
+        "Records": 18147,
+        "Avg_Revenue": 565959.3278508844
+      },
+      {
+        "Payment_Mode": "Debit Card",
+        "Revenue": 10257426681.0,
+        "Units_Sold": 455700,
+        "Records": 18338,
+        "Avg_Revenue": 559353.6198603992
+      },
+      {
+        "Payment_Mode": "UPI",
+        "Revenue": 10198402068.852,
+        "Units_Sold": 452501,
+        "Records": 18161,
+        "Avg_Revenue": 561555.0943699136
+      }
+    ],
+    "by_discount": [
+      {
+        "Discount_Percentage": 0,
+        "Revenue": 9142696563.32,
+        "Total_Sales": 9142696563.32,
+        "Discount_Amount": 0.0,
+        "Units_Sold": 362684,
+        "Records": 14560,
+        "Avg_Revenue": 627932.456271978,
+        "Avg_Units": 24.909615384615385
+      },
+      {
+        "Discount_Percentage": 5,
+        "Revenue": 8618498480.1775,
+        "Total_Sales": 9072103663.22,
+        "Discount_Amount": 453605182.96,
+        "Units_Sold": 362478,
+        "Records": 14556,
+        "Avg_Revenue": 592092.5034472039,
+        "Avg_Units": 24.902308326463313
+      },
+      {
+        "Discount_Percentage": 10,
+        "Revenue": 8219566240.695,
+        "Total_Sales": 9132851378.55,
+        "Discount_Amount": 913285137.2,
+        "Units_Sold": 362443,
+        "Records": 14600,
+        "Avg_Revenue": 562983.9890886986,
+        "Avg_Units": 24.82486301369863
+      },
+      {
+        "Discount_Percentage": 15,
+        "Revenue": 7899384741.9215,
+        "Total_Sales": 9293393813.82,
+        "Discount_Amount": 1394009071.86,
+        "Units_Sold": 368983,
+        "Records": 14740,
+        "Avg_Revenue": 535914.8400218114,
+        "Avg_Units": 25.032767978290366
+      },
+      {
+        "Discount_Percentage": 20,
+        "Revenue": 7253636838.928,
+        "Total_Sales": 9067046048.66,
+        "Discount_Amount": 1813409210.18,
+        "Units_Sold": 360717,
+        "Records": 14544,
+        "Avg_Revenue": 498737.4064169417,
+        "Avg_Units": 24.801773927392738
+      }
+    ],
+    "by_promotion": [
+      {
+        "Promotion_Applied": "No",
+        "Revenue": 28847458517.644,
+        "Units_Sold": 1273679,
+        "Records": 51151,
+        "Avg_Revenue": 563966.6578882915,
+        "Avg_Units": 24.90037340423452,
+        "Avg_Discount": 9.981818537271998
+      },
+      {
+        "Promotion_Applied": "Yes",
+        "Revenue": 12286324347.398,
+        "Units_Sold": 543626,
+        "Records": 21849,
+        "Avg_Revenue": 562328.9096708316,
+        "Avg_Units": 24.8810471875143,
+        "Avg_Discount": 10.077349077760996
+      }
+    ],
+    "by_holiday": [
+      {
+        "Holiday_Label": "Holiday",
+        "Revenue": 492868114.898,
+        "Units_Sold": 21390,
+        "Records": 897,
+        "Avg_Revenue": 549462.781380156,
+        "Unique_Days": 184,
+        "Avg_Daily_Revenue": 2678631.059228261
+      },
+      {
+        "Holiday_Label": "Non-Holiday",
+        "Revenue": 40640914750.144,
+        "Units_Sold": 1795915,
+        "Records": 72103,
+        "Avg_Revenue": 563650.8155020457,
+        "Unique_Days": 731,
+        "Avg_Daily_Revenue": 55596326.60758413
+      }
+    ]
+  },
+  "time_series": {
+    "yearly": [
+      {
+        "Year": 2023,
+        "Revenue": 20641105508.517,
+        "Units_Sold": 910315,
+        "Records": 36573,
+        "Avg_Revenue": 564380.9780033631
+      },
+      {
+        "Year": 2024,
+        "Revenue": 20492677356.525,
+        "Units_Sold": 906990,
+        "Records": 36427,
+        "Avg_Revenue": 562568.3519511627
+      }
+    ],
+    "yoy_revenue_growth_pct": -0.72,
+    "quarterly": [
+      {
+        "Year": 2023,
+        "Quarter": 1,
+        "Quarter_Label": "Q1",
+        "Revenue": 5137851996.214,
+        "Units_Sold": 224737,
+        "Records": 9081,
+        "Period": "2023-Q1"
+      },
+      {
+        "Year": 2023,
+        "Quarter": 2,
+        "Quarter_Label": "Q2",
+        "Revenue": 5072596266.308,
+        "Units_Sold": 226317,
+        "Records": 9047,
+        "Period": "2023-Q2"
+      },
+      {
+        "Year": 2023,
+        "Quarter": 3,
+        "Quarter_Label": "Q3",
+        "Revenue": 5207657357.5965,
+        "Units_Sold": 230482,
+        "Records": 9223,
+        "Period": "2023-Q3"
+      },
+      {
+        "Year": 2023,
+        "Quarter": 4,
+        "Quarter_Label": "Q4",
+        "Revenue": 5222999888.3985,
+        "Units_Sold": 228779,
+        "Records": 9222,
+        "Period": "2023-Q4"
+      },
+      {
+        "Year": 2024,
+        "Quarter": 1,
+        "Quarter_Label": "Q1",
+        "Revenue": 5011094786.2485,
+        "Units_Sold": 223071,
+        "Records": 8991,
+        "Period": "2024-Q1"
+      },
+      {
+        "Year": 2024,
+        "Quarter": 2,
+        "Quarter_Label": "Q2",
+        "Revenue": 5028132129.2875,
+        "Units_Sold": 224419,
+        "Records": 9066,
+        "Period": "2024-Q2"
+      },
+      {
+        "Year": 2024,
+        "Quarter": 3,
+        "Quarter_Label": "Q3",
+        "Revenue": 5250938290.2445,
+        "Units_Sold": 231022,
+        "Records": 9258,
+        "Period": "2024-Q3"
+      },
+      {
+        "Year": 2024,
+        "Quarter": 4,
+        "Quarter_Label": "Q4",
+        "Revenue": 5202512150.7445,
+        "Units_Sold": 228478,
+        "Records": 9112,
+        "Period": "2024-Q4"
+      }
+    ],
+    "monthly": [
+      {
+        "Year": 2023,
+        "Month": 1,
+        "Month_Name": "January",
+        "Year_Month": "2023-01",
+        "Revenue": 1827349859.1565,
+        "Units_Sold": 79663,
+        "Records": 3188,
+        "Avg_Revenue": 573196.3171758156,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 58946769.65020968
+      },
+      {
+        "Year": 2023,
+        "Month": 2,
+        "Month_Name": "February",
+        "Year_Month": "2023-02",
+        "Revenue": 1580617839.235,
+        "Units_Sold": 69471,
+        "Records": 2796,
+        "Avg_Revenue": 565313.9625304005,
+        "Unique_Days": 28,
+        "Avg_Daily_Revenue": 56450637.115535714
+      },
+      {
+        "Year": 2023,
+        "Month": 3,
+        "Month_Name": "March",
+        "Year_Month": "2023-03",
+        "Revenue": 1729884297.8225,
+        "Units_Sold": 75603,
+        "Records": 3097,
+        "Avg_Revenue": 558567.7422739748,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 55802719.28459677
+      },
+      {
+        "Year": 2023,
+        "Month": 4,
+        "Month_Name": "April",
+        "Year_Month": "2023-04",
+        "Revenue": 1706695985.2445,
+        "Units_Sold": 75781,
+        "Records": 3003,
+        "Avg_Revenue": 568330.3314167499,
+        "Unique_Days": 30,
+        "Avg_Daily_Revenue": 56889866.17481666
+      },
+      {
+        "Year": 2023,
+        "Month": 5,
+        "Month_Name": "May",
+        "Year_Month": "2023-05",
+        "Revenue": 1723353936.8785,
+        "Units_Sold": 77018,
+        "Records": 3065,
+        "Avg_Revenue": 562268.8211675367,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 55592062.47995161
+      },
+      {
+        "Year": 2023,
+        "Month": 6,
+        "Month_Name": "June",
+        "Year_Month": "2023-06",
+        "Revenue": 1642546344.185,
+        "Units_Sold": 73518,
+        "Records": 2979,
+        "Avg_Revenue": 551375.0735767036,
+        "Unique_Days": 30,
+        "Avg_Daily_Revenue": 54751544.806166664
+      },
+      {
+        "Year": 2023,
+        "Month": 7,
+        "Month_Name": "July",
+        "Year_Month": "2023-07",
+        "Revenue": 1740116903.199,
+        "Units_Sold": 76525,
+        "Records": 3058,
+        "Avg_Revenue": 569037.5746236101,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 56132803.328999996
+      },
+      {
+        "Year": 2023,
+        "Month": 8,
+        "Month_Name": "August",
+        "Year_Month": "2023-08",
+        "Revenue": 1755809542.683,
+        "Units_Sold": 78441,
+        "Records": 3129,
+        "Avg_Revenue": 561140.793442953,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 56639017.50590323
+      },
+      {
+        "Year": 2023,
+        "Month": 9,
+        "Month_Name": "September",
+        "Year_Month": "2023-09",
+        "Revenue": 1711730911.7145,
+        "Units_Sold": 75516,
+        "Records": 3036,
+        "Avg_Revenue": 563811.2357425889,
+        "Unique_Days": 30,
+        "Avg_Daily_Revenue": 57057697.05715
+      },
+      {
+        "Year": 2023,
+        "Month": 10,
+        "Month_Name": "October",
+        "Year_Month": "2023-10",
+        "Revenue": 1762008237.7375,
+        "Units_Sold": 77147,
+        "Records": 3058,
+        "Avg_Revenue": 576196.2844138326,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 56838975.41088709
+      },
+      {
+        "Year": 2023,
+        "Month": 11,
+        "Month_Name": "November",
+        "Year_Month": "2023-11",
+        "Revenue": 1708736832.253,
+        "Units_Sold": 74610,
+        "Records": 3045,
+        "Avg_Revenue": 561161.5212653531,
+        "Unique_Days": 30,
+        "Avg_Daily_Revenue": 56957894.40843333
+      },
+      {
+        "Year": 2023,
+        "Month": 12,
+        "Month_Name": "December",
+        "Year_Month": "2023-12",
+        "Revenue": 1752254818.408,
+        "Units_Sold": 77022,
+        "Records": 3119,
+        "Avg_Revenue": 561800.1982712408,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 56524348.98090322
+      },
+      {
+        "Year": 2024,
+        "Month": 1,
+        "Month_Name": "January",
+        "Year_Month": "2024-01",
+        "Revenue": 1762552783.354,
+        "Units_Sold": 77196,
+        "Records": 3136,
+        "Avg_Revenue": 562038.5151001276,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 56856541.39851613
+      },
+      {
+        "Year": 2024,
+        "Month": 2,
+        "Month_Name": "February",
+        "Year_Month": "2024-02",
+        "Revenue": 1567799579.3175,
+        "Units_Sold": 70354,
+        "Records": 2823,
+        "Avg_Revenue": 555366.4822236983,
+        "Unique_Days": 29,
+        "Avg_Daily_Revenue": 54062054.45922414
+      },
+      {
+        "Year": 2024,
+        "Month": 3,
+        "Month_Name": "March",
+        "Year_Month": "2024-03",
+        "Revenue": 1680742423.577,
+        "Units_Sold": 75521,
+        "Records": 3032,
+        "Avg_Revenue": 554334.5724198548,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 54217497.53474193
+      },
+      {
+        "Year": 2024,
+        "Month": 4,
+        "Month_Name": "April",
+        "Year_Month": "2024-04",
+        "Revenue": 1644747740.814,
+        "Units_Sold": 74423,
+        "Records": 2968,
+        "Avg_Revenue": 554160.2900316712,
+        "Unique_Days": 30,
+        "Avg_Daily_Revenue": 54824924.693799995
+      },
+      {
+        "Year": 2024,
+        "Month": 5,
+        "Month_Name": "May",
+        "Year_Month": "2024-05",
+        "Revenue": 1696153985.1675,
+        "Units_Sold": 75711,
+        "Records": 3083,
+        "Avg_Revenue": 550163.4723216024,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 54714644.68282258
+      },
+      {
+        "Year": 2024,
+        "Month": 6,
+        "Month_Name": "June",
+        "Year_Month": "2024-06",
+        "Revenue": 1687230403.306,
+        "Units_Sold": 74285,
+        "Records": 3015,
+        "Avg_Revenue": 559612.0740650083,
+        "Unique_Days": 30,
+        "Avg_Daily_Revenue": 56241013.44353333
+      },
+      {
+        "Year": 2024,
+        "Month": 7,
+        "Month_Name": "July",
+        "Year_Month": "2024-07",
+        "Revenue": 1765184268.037,
+        "Units_Sold": 77621,
+        "Records": 3101,
+        "Avg_Revenue": 569230.6572192841,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 56941428.001193546
+      },
+      {
+        "Year": 2024,
+        "Month": 8,
+        "Month_Name": "August",
+        "Year_Month": "2024-08",
+        "Revenue": 1794858210.791,
+        "Units_Sold": 78083,
+        "Records": 3152,
+        "Avg_Revenue": 569434.711545368,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 57898651.960999995
+      },
+      {
+        "Year": 2024,
+        "Month": 9,
+        "Month_Name": "September",
+        "Year_Month": "2024-09",
+        "Revenue": 1690895811.4165,
+        "Units_Sold": 75318,
+        "Records": 3005,
+        "Avg_Revenue": 562694.1136161397,
+        "Unique_Days": 30,
+        "Avg_Daily_Revenue": 56363193.71388333
+      },
+      {
+        "Year": 2024,
+        "Month": 10,
+        "Month_Name": "October",
+        "Year_Month": "2024-10",
+        "Revenue": 1776147738.0945,
+        "Units_Sold": 78334,
+        "Records": 3113,
+        "Avg_Revenue": 570558.2197540958,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 57295088.32562903
+      },
+      {
+        "Year": 2024,
+        "Month": 11,
+        "Month_Name": "November",
+        "Year_Month": "2024-11",
+        "Revenue": 1684455813.7315,
+        "Units_Sold": 74428,
+        "Records": 2958,
+        "Avg_Revenue": 569457.6787462812,
+        "Unique_Days": 30,
+        "Avg_Daily_Revenue": 56148527.12438333
+      },
+      {
+        "Year": 2024,
+        "Month": 12,
+        "Month_Name": "December",
+        "Year_Month": "2024-12",
+        "Revenue": 1741908598.9185,
+        "Units_Sold": 75716,
+        "Records": 3041,
+        "Avg_Revenue": 572807.826017264,
+        "Unique_Days": 31,
+        "Avg_Daily_Revenue": 56190599.9651129
+      }
+    ],
+    "day_of_week": [
+      {
+        "Day_Of_Week": 0,
+        "Day_Name": "Monday",
+        "Revenue": 5858594894.876,
+        "Units_Sold": 258763,
+        "Records": 10435,
+        "Avg_Revenue": 561436.9808218495
+      },
+      {
+        "Day_Of_Week": 1,
+        "Day_Name": "Tuesday",
+        "Revenue": 5965085870.3025,
+        "Units_Sold": 262466,
+        "Records": 10484,
+        "Avg_Revenue": 568970.4187621614
+      },
+      {
+        "Day_Of_Week": 2,
+        "Day_Name": "Wednesday",
+        "Revenue": 5907276251.396,
+        "Units_Sold": 263080,
+        "Records": 10513,
+        "Avg_Revenue": 561902.0499758394
+      },
+      {
+        "Day_Of_Week": 3,
+        "Day_Name": "Thursday",
+        "Revenue": 5894961521.455,
+        "Units_Sold": 258556,
+        "Records": 10333,
+        "Avg_Revenue": 570498.5504166264
+      },
+      {
+        "Day_Of_Week": 4,
+        "Day_Name": "Friday",
+        "Revenue": 5803041796.927,
+        "Units_Sold": 256559,
+        "Records": 10321,
+        "Avg_Revenue": 562255.7694920066
+      },
+      {
+        "Day_Of_Week": 5,
+        "Day_Name": "Saturday",
+        "Revenue": 5848277038.9325,
+        "Units_Sold": 258516,
+        "Records": 10416,
+        "Avg_Revenue": 561470.5298514304
+      },
+      {
+        "Day_Of_Week": 6,
+        "Day_Name": "Sunday",
+        "Revenue": 5856545491.153,
+        "Units_Sold": 259365,
+        "Records": 10498,
+        "Avg_Revenue": 557872.4986809868
+      }
+    ],
+    "weekend_vs_weekday": [
+      {
+        "Weekend_Label": "Weekday",
+        "Revenue": 29428960334.9565,
+        "Units_Sold": 1299424,
+        "Records": 52086,
+        "Avg_Revenue": 565007.1100671294,
+        "Unique_Days": 522,
+        "Avg_Daily_Revenue": 56377318.649341956
+      },
+      {
+        "Weekend_Label": "Weekend",
+        "Revenue": 11704822530.0855,
+        "Units_Sold": 517881,
+        "Records": 20914,
+        "Avg_Revenue": 559664.4606524577,
+        "Unique_Days": 209,
+        "Avg_Daily_Revenue": 56003935.55064833
+      }
+    ]
+  },
+  "correlations": {
+    "Unit_Price": {
+      "Unit_Price": 1.0,
+      "Units_Sold": 0.0051,
+      "Total_Sales": 0.6603,
+      "Discount_Percentage": 0.0013,
+      "Revenue": 0.6558,
+      "Stock_On_Hand": -0.0044,
+      "Store_Rating": -0.0009
+    },
+    "Units_Sold": {
+      "Unit_Price": 0.0051,
+      "Units_Sold": 1.0,
+      "Total_Sales": 0.655,
+      "Discount_Percentage": -0.0008,
+      "Revenue": 0.6502,
+      "Stock_On_Hand": 0.0026,
+      "Store_Rating": 0.0065
+    },
+    "Total_Sales": {
+      "Unit_Price": 0.6603,
+      "Units_Sold": 0.655,
+      "Total_Sales": 1.0,
+      "Discount_Percentage": -0.0004,
+      "Revenue": 0.9929,
+      "Stock_On_Hand": -0.0008,
+      "Store_Rating": 0.0033
+    },
+    "Discount_Percentage": {
+      "Unit_Price": 0.0013,
+      "Units_Sold": -0.0008,
+      "Total_Sales": -0.0004,
+      "Discount_Percentage": 1.0,
+      "Revenue": -0.09,
+      "Stock_On_Hand": 0.0064,
+      "Store_Rating": 0.001
+    },
+    "Revenue": {
+      "Unit_Price": 0.6558,
+      "Units_Sold": 0.6502,
+      "Total_Sales": 0.9929,
+      "Discount_Percentage": -0.09,
+      "Revenue": 1.0,
+      "Stock_On_Hand": -0.0015,
+      "Store_Rating": 0.003
+    },
+    "Stock_On_Hand": {
+      "Unit_Price": -0.0044,
+      "Units_Sold": 0.0026,
+      "Total_Sales": -0.0008,
+      "Discount_Percentage": 0.0064,
+      "Revenue": -0.0015,
+      "Stock_On_Hand": 1.0,
+      "Store_Rating": 0.0009
+    },
+    "Store_Rating": {
+      "Unit_Price": -0.0009,
+      "Units_Sold": 0.0065,
+      "Total_Sales": 0.0033,
+      "Discount_Percentage": 0.001,
+      "Revenue": 0.003,
+      "Stock_On_Hand": 0.0009,
+      "Store_Rating": 1.0
+    }
+  }
+}

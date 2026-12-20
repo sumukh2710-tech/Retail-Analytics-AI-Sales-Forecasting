@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+conda-meta/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & local config
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Temporary / duplicate raw uploads (canonical copy lives in data/Retail_Sales_Data.xlsx)
+~$*.xlsx
+*.tmp
+*.log
+data/cleaned_retail_sales.csv
+4877028-Retail_Sales_Data (1) (1).xlsx
+4877005-Retail_Analytics_and_AI-Powered_Sales_Forecasting_System (1).pdf

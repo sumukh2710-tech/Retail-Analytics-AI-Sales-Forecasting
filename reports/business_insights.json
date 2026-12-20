@@ -1,0 +1,79 @@
+[
+  {
+    "category": "Product Categories",
+    "severity": "positive",
+    "title": "Top Category: Electronics",
+    "fact": "Electronics leads revenue at \u20b9831.85 Cr (20.22% share, 367,921 units), ahead of Sports at \u20b9816.63 Cr (19.85% share) by 1.86%.",
+    "recommendation": "Maintain priority stock buffers in Electronics while reviewing assortment depth and cross-merchandising opportunities for Sports."
+  },
+  {
+    "category": "Store Performance",
+    "severity": "positive",
+    "title": "Best Store: Delhi (STR_103)",
+    "fact": "Delhi (North) generated \u20b9522.31 Cr (12.70% share, avg rating 4.25). Lowest-revenue store is Hyderabad (STR_106) at \u20b9504.08 Cr \u2014 a gap of \u20b918.23 Cr (3.62%).",
+    "recommendation": "Audit replenishment speed, SKU availability, and customer conversion in Hyderabad against Delhi operational practices."
+  },
+  {
+    "category": "Regional Dynamics",
+    "severity": "info",
+    "title": "Highest Revenue Region: West",
+    "fact": "West accounts for \u20b91,540.99 Cr (37.46% share) across 3 store(s). On a per-store normalized basis, North leads at \u20b9522.31 Cr per store.",
+    "recommendation": "Evaluate regional expansion and marketing budgets using revenue-per-store rather than raw regional totals so single-store regions (North, East) are benchmarked fairly."
+  },
+  {
+    "category": "Seasonality & Trends",
+    "severity": "info",
+    "title": "Peak Revenue Month: 2023-01",
+    "fact": "2023-01 recorded the highest total revenue at \u20b9182.73 Cr (31 days), while 2024-02 was lowest at \u20b9156.78 Cr (29 days). Normalizing for month length, 2023-01 led average daily revenue at \u20b95.89 Cr/day.",
+    "recommendation": "Plan staffing and inventory around daily run-rate rather than raw monthly totals so shorter months (February) are not mistakenly flagged as demand drops."
+  },
+  {
+    "category": "Year-over-Year Growth",
+    "severity": "warning",
+    "title": "2024 vs 2023 Revenue Change: -0.72%",
+    "fact": "Total revenue declined from \u20b92,064.11 Cr in 2023 to \u20b92,049.27 Cr in 2024 (-0.72%, diff -\u20b914.84 Cr).",
+    "recommendation": "Investigate pricing elasticity, store traffic, and discount mix shifts between 2023 and 2024 to re-ignite top-line momentum."
+  },
+  {
+    "category": "Product & Brand Mix",
+    "severity": "info",
+    "title": "Leading Brand: Levis | Top Product: PRD_713",
+    "fact": "Brand Levis leads with \u20b9213.63 Cr. By Product_ID, PRD_713 generated \u20b96.78 Cr vs PRD_083 at \u20b91.92 Cr. Note: Product_IDs are reused across multiple categories and brands in the source dataset.",
+    "recommendation": "Standardize unique SKU identifiers in the ERP/POS master table before executing automated SKU-level markdowns or discontinuation decisions."
+  },
+  {
+    "category": "Discounts & Promotions",
+    "severity": "warning",
+    "title": "Effective Discount Leakage: 10.01% (\u20b9457.43 Cr)",
+    "fact": "Promotional transactions represent 29.87% of revenue, with average revenue per record of \u20b95.62 L vs \u20b95.64 L for non-promotional sales (-0.29% difference). Total price discounts reduced gross sales by \u20b9457.43 Cr.",
+    "recommendation": "Test reducing blanket 15\u201320% discounts on price-inelastic items and reallocate budget toward targeted Returning-customer loyalty incentives where avg lift is verifiable."
+  },
+  {
+    "category": "Inventory Risk",
+    "severity": "warning",
+    "title": "Low-Stock Exposure: 11.01% of Records (<100 Units)",
+    "fact": "8,039 sales records (11.01%) occurred with Stock_On_Hand below 100 units. Sports accounts for the largest count of low-stock observations.",
+    "recommendation": "Set automated reorder point alerts below 100 units, prioritizing high-velocity SKUs inside Sports and High-Performing stores."
+  },
+  {
+    "category": "Data Quality Governance",
+    "severity": "warning",
+    "title": "Holiday Flag Pattern Requires Verification",
+    "fact": "Holiday_Flag = 1 spans 184 distinct dates in the filtered dataset (concentrated on days 10\u201312 of Jan\u2013Sep and days 10\u201331 of Oct\u2013Dec in the full dataset).",
+    "recommendation": "Join sales records with an authoritative national/regional holiday calendar before using Holiday_Flag for promotional lift modeling or holiday staffing plans."
+  },
+  {
+    "category": "AI Sales Forecast",
+    "severity": "positive",
+    "title": "Best Daily Model: ARIMA",
+    "fact": "Selected via lowest holdout RMSE, ARIMA projects \u20b9168.91 Cr over the next 30 days and \u20b9506.63 Cr over the next 90 days, compared with a historical daily mean of \u20b95.63 Cr.",
+    "recommendation": "Review weekly actuals against the 95% forecast band; trigger procurement adjustments only when actual demand breaks consistently outside the confidence interval."
+  },
+  {
+    "category": "Store Segmentation",
+    "severity": "info",
+    "title": "K-Means Identified 3 Store Tiers",
+    "fact": "Using 7 standardized store KPIs (silhouette=0.3819), the top tier ('High-Performing') includes Delhi, Bangalore, Mumbai, Chennai averaging \u20b9518.62 Cr per store.",
+    "recommendation": "Tailor inventory allocation, store manager KPIs, and marketing support distinctly by segment instead of applying a uniform policy across all 8 locations."
+  }
+]

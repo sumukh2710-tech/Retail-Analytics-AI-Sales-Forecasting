@@ -1,0 +1,89 @@
+{
+  "daily_best_model": "ARIMA",
+  "daily_metrics": [
+    {
+      "model": "ARIMA",
+      "mae": 5551923.68,
+      "rmse": 6697292.33,
+      "mape_pct": 9.98,
+      "r2": -0.0014,
+      "notes": "order=(2, 0, 1), AIC=23,074.7"
+    },
+    {
+      "model": "SARIMA",
+      "mae": 5551699.36,
+      "rmse": 6700594.78,
+      "mape_pct": 9.98,
+      "r2": -0.0024,
+      "notes": "order=(1, 0, 1), seasonal=(1, 0, 1, 7), AIC=22,827.6"
+    },
+    {
+      "model": "Exponential Smoothing",
+      "mae": 5652970.2,
+      "rmse": 6768267.96,
+      "mape_pct": 10.22,
+      "r2": -0.0228,
+      "notes": "Holt-Winters damped trend, seasonal=yes"
+    },
+    {
+      "model": "Random Forest",
+      "mae": 5678303.02,
+      "rmse": 6765677.78,
+      "mape_pct": 10.29,
+      "r2": -0.022,
+      "notes": "n_estimators=200, max_depth=8, recursive lags"
+    },
+    {
+      "model": "XGBoost",
+      "mae": 5846387.88,
+      "rmse": 7015643.94,
+      "mape_pct": 10.58,
+      "r2": -0.0989,
+      "notes": "n_estimators=200, lr=0.05, recursive lags"
+    }
+  ],
+  "monthly_best_model": "Exponential Smoothing",
+  "monthly_metrics": [
+    {
+      "model": "ARIMA",
+      "mae": 50488946.54,
+      "rmse": 59792272.35,
+      "mape_pct": 2.86,
+      "r2": -1.0586,
+      "notes": "order=(1, 0, 0), AIC=660.0"
+    },
+    {
+      "model": "SARIMA",
+      "mae": 61897311.3,
+      "rmse": 70699269.22,
+      "mape_pct": 3.51,
+      "r2": -1.8781,
+      "notes": "order=(1, 0, 0), seasonal=(0, 0, 1, 12), AIC=196.9"
+    },
+    {
+      "model": "Exponential Smoothing",
+      "mae": 46638384.88,
+      "rmse": 51806315.13,
+      "mape_pct": 2.65,
+      "r2": -0.5454,
+      "notes": "Holt-Winters damped trend, seasonal=no"
+    },
+    {
+      "model": "Random Forest",
+      "mae": 49696874.75,
+      "rmse": 58226433.0,
+      "mape_pct": 2.82,
+      "r2": -0.9522,
+      "notes": "n_estimators=150, max_depth=4, recursive lags"
+    },
+    {
+      "model": "XGBoost",
+      "mae": 46872670.45,
+      "rmse": 55843197.4,
+      "mape_pct": 2.65,
+      "r2": -0.7956,
+      "notes": "n_estimators=100, lr=0.05, recursive lags"
+    }
+  ],
+  "xgboost_available": true
+}

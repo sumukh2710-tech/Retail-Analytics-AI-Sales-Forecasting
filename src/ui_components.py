@@ -43,6 +43,20 @@ def inject_custom_css() -> None:
             background-color: {THEME["teal"]} !important;
             color: #FFFFFF !important;
         }}
+        section[data-testid="stSidebar"] button {{
+            background-color: {THEME["teal"]} !important;
+            color: #FFFFFF !important;
+            border: 1px solid {THEME["teal_light"]} !important;
+        }}
+        section[data-testid="stSidebar"] button:hover {{
+            background-color: {THEME["teal_light"]} !important;
+        }}
+        section[data-testid="stSidebar"] code {{
+            background-color: #163354 !important;
+            color: #5EEAD4 !important;
+            border-radius: 4px;
+            padding: 1px 4px;
+        }}
         section[data-testid="stSidebar"] hr {{
             border-color: #27486D !important;
         }}
@@ -235,22 +249,14 @@ def render_insight_card(item: dict) -> None:
 
 def apply_plotly_theme(fig: go.Figure, height: int = 380, title: str | None = None) -> go.Figure:
     """Apply consistent light enterprise styling to all Plotly figures."""
-    fig.update_layout(
+    layout_kwargs = dict(
         template="plotly_white",
         height=height,
-        title=dict(
-            text=title or "",
-            font=dict(size=14, color=THEME["navy"]),
-            x=0.01,
-            xanchor="left",
-        )
-        if title
-        else None,
         font=dict(family="Inter, Segoe UI, Arial, sans-serif", color=THEME["slate"], size=12),
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="#FFFFFF",
         colorway=CHART_PALETTE,
-        margin=dict(l=40, r=20, t=44 if title else 24, b=40),
+        margin=dict(l=40, r=28, t=44 if title else 28, b=40),
         hoverlabel=dict(bgcolor=THEME["navy"], font_color="#FFFFFF", font_size=12),
         legend=dict(
             orientation="h",
@@ -261,6 +267,16 @@ def apply_plotly_theme(fig: go.Figure, height: int = 380, title: str | None = No
             font=dict(size=11),
         ),
     )
+    if title:
+        layout_kwargs["title"] = dict(
+            text=title,
+            font=dict(size=14, color=THEME["navy"]),
+            x=0.01,
+            xanchor="left",
+        )
+    else:
+        layout_kwargs["title"] = dict(text="")
+    fig.update_layout(**layout_kwargs)
     fig.update_xaxes(showgrid=False, linecolor=THEME["border"])
     fig.update_yaxes(gridcolor="#EEF2F6", linecolor=THEME["border"], zeroline=False)
     return fig

@@ -45,33 +45,38 @@ REQUIRED_COLUMNS = [
     "Holiday_Flag",
 ]
 
-# Enterprise Navy & Teal Design System
+# Premium Light SaaS Design System — Retail Analytics Intelligence
 THEME = {
-    "navy": "#0F2942",
-    "navy_mid": "#1E3A5F",
+    "navy": "#172B4D",
+    "navy_mid": "#253858",
     "teal": "#0D9488",
     "teal_light": "#14B8A6",
     "teal_soft": "#CCFBF1",
+    "blue": "#3B82F6",
+    "indigo": "#3B82F6",
+    "success": "#16A34A",
+    "emerald": "#16A34A",
+    "warning": "#F59E0B",
+    "amber": "#F59E0B",
+    "danger": "#DC2626",
+    "coral": "#DC2626",
+    "purple": "#6366F1",
+    "text": "#1E293B",
     "slate": "#334155",
     "muted": "#64748B",
     "border": "#E2E8F0",
-    "bg": "#F8FAFC",
+    "bg": "#F5F7FA",
     "card": "#FFFFFF",
-    "amber": "#D97706",
-    "coral": "#DC2626",
-    "emerald": "#059669",
-    "indigo": "#2563EB",
-    "purple": "#7C3AED",
 }
 
 CHART_PALETTE = [
-    "#0F2942",  # Navy
-    "#0D9488",  # Teal
-    "#2563EB",  # Blue
-    "#D97706",  # Amber
-    "#059669",  # Emerald
-    "#7C3AED",  # Violet
-    "#DC2626",  # Crimson
+    "#172B4D",  # Primary Navy
+    "#0D9488",  # Accent Teal
+    "#3B82F6",  # Secondary Blue
+    "#16A34A",  # Success Green
+    "#F59E0B",  # Warning Amber
+    "#6366F1",  # Indigo
+    "#DC2626",  # Danger Red
     "#0891B2",  # Cyan
     "#475569",  # Slate
     "#EA580C",  # Orange

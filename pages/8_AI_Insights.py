@@ -24,7 +24,7 @@ from src.ui_components import (
 
 _, df, _ = setup_page(
     "AI Business Insights",
-    "Automated, zero-API-dependency insights engine built directly from live calculations — strictly separating Verified Facts from Management Recommendations.",
+    "Zero-API automated intelligence engine separating Verified Calculated Facts from Strategic Recommendations.",
     icon="💡",
     filter_key="insights",
 )
@@ -49,39 +49,42 @@ info_cnt = sum(1 for i in insights if i["severity"] == "info")
 
 c1, c2, c3, c4 = st.columns(4)
 with c1:
-    render_kpi_card("Total Insights Generated", str(len(insights)), "Computed from active dataset slice", "navy")
+    render_kpi_card("Total Insights", str(len(insights)), "Live from active filters", "navy", icon="🧠")
 with c2:
-    render_kpi_card("Strengths / Growth Drivers", str(pos_cnt), "Positive performance signals", "emerald")
+    render_kpi_card("Growth Drivers", str(pos_cnt), "Positive signals", "success", icon="✅")
 with c3:
-    render_kpi_card("Risks & Advisories", str(warn_cnt), "Discounts, stock & data quality", "amber")
+    render_kpi_card("Risks & Advisories", str(warn_cnt), "Discounts, stock & DQ", "warning", icon="⚠️")
 with c4:
-    render_kpi_card("Operational Findings", str(info_cnt), "Mix, region & segmentation", "teal")
+    render_kpi_card("Operational Findings", str(info_cnt), "Mix, region & tiers", "blue", icon="ℹ️")
 
-# Category filter
 categories = sorted({i["category"] for i in insights})
-sel_cats = st.multiselect("Filter Insights by Domain", categories, default=[])
+sel_cats = st.multiselect("Filter Insights by Business Domain", categories, default=[])
 filtered_insights = [i for i in insights if not sel_cats or i["category"] in sel_cats]
 
-render_section_title("Facts vs Strategic Recommendations")
-for item in filtered_insights:
-    render_insight_card(item)
+render_section_title("Facts vs Strategic Recommendations", f"Showing {len(filtered_insights)} of {len(insights)} insights")
 
-# Exports
-render_section_title("Export Insights Report")
-dl1, dl2 = st.columns(2)
-with dl1:
-    st.download_button(
-        "Download Insights CSV",
-        data=dataframe_to_csv_bytes(insights_to_dataframe(filtered_insights)),
-        file_name="retail_business_insights.csv",
-        mime="text/csv",
-        use_container_width=True,
-    )
-with dl2:
-    st.download_button(
-        "Download Insights JSON",
-        data=object_to_json_bytes(filtered_insights),
-        file_name="retail_business_insights.json",
-        mime="application/json",
-        use_container_width=True,
-    )
+col_a, col_b = st.columns(2)
+for idx, item in enumerate(filtered_insights):
+    with (col_a if idx % 2 == 0 else col_b):
+        render_insight_card(item)
+
+with st.container(border=True):
+    hd_l, dl1, dl2 = st.columns([2.2, 1, 1])
+    with hd_l:
+        render_section_title("Export Insights Report")
+    with dl1:
+        st.download_button(
+            "Download CSV",
+            data=dataframe_to_csv_bytes(insights_to_dataframe(filtered_insights)),
+            file_name="retail_business_insights.csv",
+            mime="text/csv",
+            use_container_width=True,
+        )
+    with dl2:
+        st.download_button(
+            "Download JSON",
+            data=object_to_json_bytes(filtered_insights),
+            file_name="retail_business_insights.json",
+            mime="application/json",
+            use_container_width=True,
+        )
